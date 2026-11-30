@@ -1,0 +1,19 @@
+{
+    "name":  "Test on change",
+    "description":  "Run tests after engine, state or data edits",
+    "version":  "1",
+    "enabled":  true,
+    "when":  {
+                 "type":  "fileEdited",
+                 "patterns":  [
+                                  "src/engine/**",
+                                  "src/state/**",
+                                  "src/data/**",
+                                  "src/storage/**"
+                              ]
+             },
+    "then":  {
+                 "prompt":  "Run npm test. If tests fail, fix the cause and rerun.",
+                 "type":  "askAgent"
+             }
+}

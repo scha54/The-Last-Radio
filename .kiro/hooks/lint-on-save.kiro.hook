@@ -1,0 +1,17 @@
+{
+    "name":  "Lint on save",
+    "description":  "Lint TypeScript sources after edits",
+    "version":  "1",
+    "enabled":  true,
+    "when":  {
+                 "type":  "fileEdited",
+                 "patterns":  [
+                                  "src/**/*.ts",
+                                  "src/**/*.tsx"
+                              ]
+             },
+    "then":  {
+                 "prompt":  "Run npm run lint and fix any errors in the changed files.",
+                 "type":  "askAgent"
+             }
+}

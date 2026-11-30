@@ -1,0 +1,31 @@
+{
+  "pbtResults": {},
+  "executionHistory": {
+    "M14. Optional: Supabase adapter for cross-device progress": [
+      {
+        "executionId": "25aeb4e0-0a8b-44c4-8db4-6aaee94a8525",
+        "chatSessionId": "sess_32a86d33-a755-47fa-b79b-0e18e756468b",
+        "timestamp": 1796053770683
+      },
+      {
+        "executionId": "25aeb4e0-0a8b-44c4-8db4-6aaee94a8525",
+        "chatSessionId": "sess_32a86d33-a755-47fa-b79b-0e18e756468b",
+        "timestamp": 1796053851998
+      }
+    ],
+    "M15. Optional: recorded or neural speech assets in place of speechSynthesis": [
+      {
+        "executionId": "d6eafef8-4614-4a7d-9112-e33b4098546c",
+        "chatSessionId": "sess_d4a762b8-9799-46a7-8ac7-3c09dbf3d8a9",
+        "timestamp": 1796053871876
+      }
+    ],
+    "M15. Optional: recorded or neural speech assets in place of speechSynthesis (engine/speechAssets.ts added; AudioEngine playback and tests pending)": [
+      {
+        "executionId": "d6eafef8-4614-4a7d-9112-e33b4098546c",
+        "chatSessionId": "sess_d4a762b8-9799-46a7-8ac7-3c09dbf3d8a9",
+        "timestamp": 1796053979921
+      }
+    ]
+  }
+}

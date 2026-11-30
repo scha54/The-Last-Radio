@@ -1,0 +1,17 @@
+{
+    "name":  "Update docs",
+    "description":  "Keep README and tasks in sync after structural changes",
+    "version":  "1",
+    "enabled":  true,
+    "when":  {
+                 "type":  "fileCreated",
+                 "patterns":  [
+                                  "src/**/*.ts",
+                                  "src/**/*.tsx"
+                              ]
+             },
+    "then":  {
+                 "prompt":  "If a new module was added, update the architecture section of README.md and .kiro/specs/the-last-radio/tasks.md.",
+                 "type":  "askAgent"
+             }
+}

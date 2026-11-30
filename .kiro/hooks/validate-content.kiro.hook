@@ -1,0 +1,16 @@
+{
+    "name":  "Validate story content",
+    "description":  "Check clue integrity when stations change",
+    "version":  "1",
+    "enabled":  true,
+    "when":  {
+                 "type":  "fileEdited",
+                 "patterns":  [
+                                  "src/data/stations.ts"
+                              ]
+             },
+    "then":  {
+                 "prompt":  "Run npx vitest run src/data and confirm every clue is solvable and names its unlocked frequency.",
+                 "type":  "askAgent"
+             }
+}
