@@ -11,7 +11,8 @@
     "lint": "eslint src",
     "test": "vitest run",
     "test:watch": "vitest",
-    "validate": "npm run typecheck && npm run lint && npm run test"
+    "validate": "npm run typecheck && npm run lint && npm run test",
+    "audit": "npm audit --omit=dev --audit-level=high && npm audit signatures"
   },
   "dependencies": {
     "lucide-react": "^1.84.0",

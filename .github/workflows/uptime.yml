@@ -1,0 +1,28 @@
+name: Uptime
+on:
+  schedule:
+    - cron: '17 * * * *'
+  workflow_dispatch:
+
+permissions: {}
+
+jobs:
+  check:
+    # Set the repository variable SITE_URL (Settings > Variables) to enable. Failure emails the maintainer.
+    if: ${{ vars.SITE_URL != '' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - name: Site answers 200 and serves the app
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          curl --fail --silent --show-error --location --retry 3 --retry-delay 10 --max-time 30 "$SITE_URL" -o page.html
+          grep -q "The Last Radio" page.html
+      - name: Security headers present
+        env:
+          SITE_URL: ${{ vars.SITE_URL }}
+        run: |
+          curl --silent --head --location --max-time 30 "$SITE_URL" -o headers.txt
+          grep -qi '^content-security-policy:' headers.txt
+          grep -qi '^strict-transport-security:' headers.txt

@@ -85,3 +85,6 @@ Add a station to `src/data/stations.ts`. Keep at least 0.3 MHz between stations.
 - Voices use the browser's speech synthesis, so they sound different per platform.
 - Audio has not been judged by ear on every browser yet (task M13).
 - Progress is per browser. Cross-device sync is not implemented.
+
+## Operations
+Deploy, rollback, CI, monitoring and security headers are covered in [OPERATIONS.md](OPERATIONS.md).

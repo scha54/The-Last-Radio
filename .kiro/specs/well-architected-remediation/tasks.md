@@ -1,0 +1,12 @@
+# Tasks: Well-Architected remediation
+- [x] 1. Verify source is committed and pushed (F-02) _R1_
+- [x] 2. Add `audit` script (F-01) _R2.1, R2.2, R2.5_
+- [x] 3. Add Dependabot config (F-01) _R2.3_
+- [x] 4. Add security headers to `netlify.toml` and `vercel.json` (F-05) _R5.1, R5.2_
+- [x] 5. Add host config parity test (F-05) _R5.3_
+- [x] 6. Gate both host builds on `validate` (F-03) _R3.2_
+- [x] 7. Add CI workflow (F-01, F-03) _R2.4, R3.1_
+- [x] 8. Add uptime workflow (F-04) _R4.1, R4.2_
+- [x] 9. Write `OPERATIONS.md`, link from README (F-03, F-04) _R3.3, R3.5, R4.3, R4.4, R6_
+- [x] 10. Verify: validate, audit, build, no inline script in dist, clean-clone run _R3.4, R5.4_
+- [ ] 11. Manual after deploy (maintainer): set `SITE_URL`, enable preview deploys and deploy-failure mail, check headers with `curl -I`
